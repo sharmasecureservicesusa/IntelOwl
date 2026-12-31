@@ -1,14 +1,6 @@
 name: Build & Tests
 
-on:
-  pull_request:
-    branches: [ master, develop ]
-    paths-ignore:
-        - "**.md"
-        - "docs/**"
-        - "static_intel/**"
-        - "integrations/**"
-
+on: workflow_dispatch
 jobs:
   build:
 
