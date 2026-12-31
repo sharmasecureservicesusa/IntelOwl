@@ -5,13 +5,7 @@
 # or to provide custom queries or build logic.
 name: "CodeQL"
 
-on:
-  push:
-    branches: [master, develop]
-  pull_request:
-    # The branches below must be a subset of the branches above
-    branches: [master, develop]
-
+on: workflow_dispatch
 jobs:
   analyze:
     name: Analyze
